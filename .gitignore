@@ -20,3 +20,7 @@ report/assets/
 # Ignore Streamlit and cache
 .streamlit/
 .cache/
+
+# Ignore large raw files
+data/PS_20174392719_1491204439457_log.csv
+data/PS_20174392719_1491204439457_log.csv.zip
