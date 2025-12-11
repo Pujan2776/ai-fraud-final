@@ -1,9 +1,8 @@
 pandas
 numpy
-scikit-learn
 matplotlib
-jupyter
+scikit-learn
+xgboost
+shap
+joblib
 streamlit
-flask
-seaborn
-

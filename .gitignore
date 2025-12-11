@@ -1,0 +1,22 @@
+# Ignore virtual environments
+.venv/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore pycache files and bytecode
+__pycache__/
+*.pyc
+
+# Ignore model outputs and report assets
+models/
+report/assets/
+
+# Ignore system + IDE metadata
+.DS_Store
+.vscode/
+*.log
+
+# Ignore Streamlit and cache
+.streamlit/
+.cache/
